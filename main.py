@@ -1,9 +1,3 @@
-# -*- coding: utf-8 -*-
-"""
-Solución ACO para TSP usando la lógica original de examen2
-pero trabajando con instancias de tsplib95
-"""
-
 import numpy as np
 import matplotlib.pyplot as plt
 import tsplib95
